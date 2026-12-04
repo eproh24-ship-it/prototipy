@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Демо бронирования · Premier Apart</title><link rel="stylesheet" href="style.css"><style>
+.demo{max-width:570px;margin:48px auto;padding:24px}.demo h1{font:clamp(29px,7vw,51px)/1.1 var(--head)}.chat{padding:20px;background:white;border:1px solid var(--line);border-radius:12px}.chat p{margin:0 0 15px}.chat button{border:0}.demo label{display:grid;gap:3px;margin:0 0 12px}.demo input,.demo select{width:100%;padding:8px;min-height:44px}.demo fieldset{border:0;margin:0;padding:0}.demo select{font:inherit}.demo .sub{color:var(--muted)}.demo output{display:block}
+</style></head><body><main class="demo"><p><a href="./index.html">← К прототипу</a></p><h1>Как гость оставит заявку</h1><p class="sub">Демо сценария для Telegram. Даты и заявки в этом примере никуда не отправляются.</p>
+<div class="chat"><p id="greeting">Здравствуйте! Помогу подобрать квартиру Premier Apart в Перми.</p><button class="button amber" id="start" type="button">Забронировать</button>
+<form id="request" hidden><fieldset><legend>На какие даты приезжаете?</legend><label>Заезд <input type="date" name="arrival" required></label><label>Выезд <input type="date" name="departure" required></label></fieldset><label>Гостей <select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><label>Какой адрес интересует? <select name="address"><option>Помогите подобрать</option><option>Николая Островского, 52</option><option>Пушкина, 6</option><option>Никулина, 8</option></select></label><button class="button amber">Показать итог заявки</button></form>
+<output id="result" aria-live="polite" hidden></output><button class="button amber" id="restart" type="button" hidden>Начать заново</button></div></main>
+<script>
+const start = document.querySelector("#start");
+const form = document.querySelector("#request");
+const result = document.querySelector("#result");
+const restart = document.querySelector("#restart");
+const arrival = form.elements.arrival;
+const departure = form.elements.departure;
+
+function checkDates() {
+  const invalid = arrival.value && departure.value && departure.value <= arrival.value;
+  departure.setCustomValidity(invalid ? "Выберите дату после заезда." : "");
+}
+
+start.addEventListener("click", () => {
+  start.hidden = true;
+  form.hidden = false;
+  arrival.focus();
+});
+form.addEventListener("input", checkDates);
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  const dates = [arrival.value, departure.value].map(value => value.split("-").reverse().join("."));
+  result.textContent = "В заявке будут даты " + dates.join(" — ") + ", гостей — " + form.elements.guests.value + ". Вариант — " + form.elements.address.value + ". В рабочем боте администратор получит заявку и подтвердит наличие.";
+  form.hidden = true;
+  result.hidden = false;
+  restart.hidden = false;
+  restart.focus();
+});
+restart.addEventListener("click", () => {
+  form.reset();
+  checkDates();
+  result.hidden = true;
+  restart.hidden = true;
+  start.hidden = false;
+  start.focus();
+});
+</script></body></html>

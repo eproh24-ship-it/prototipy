@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Premier Apart — предложение по сайту</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Роли цветов постоянные, значения — под клиента: акцент из логотипа или обложки группы */
+:root{
+  --sage:#77523a; --sage-dark:#30221b; --sage-ink:#46604A; --gold:#A8762A; --mint:#eac7a5;
+  --bg:#FBF9F6; --paper:#fff; --ink:#23241F; --muted:#666A63; --line:#E3DFD3; --tint:#EFF3EC; --warn:#FBF3E2;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:46px;margin-bottom:16px}
+h2{font-size:32px;margin:0 0 6px}
+h3{font-size:22px;margin:0 0 6px}
+p{margin:11px 0}
+.sub{color:var(--muted);font-size:14.5px}
+p.sub{max-width:72ch}
+header{background:var(--sage-dark);color:#fff;padding:56px 0 48px}
+header .eyebrow{letter-spacing:3.4px;text-transform:uppercase;font-size:12px;color:var(--mint);margin-bottom:18px}
+header h1{color:#fff;max-width:24ch}
+header p{color:#E4E9E1;max-width:64ch}
+header .sub{color:#AEB9AE;margin-top:20px}
+header a{color:#E4E9E1}
+section{padding:46px 0 6px}
+.sec-num{display:block;width:max-content;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;color:var(--sage);border-bottom:2px solid var(--sage);padding-bottom:5px;margin-bottom:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px;margin:14px 0}
+.card .n{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;color:var(--sage);line-height:1;margin-bottom:6px}
+.grid.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.grid.two{grid-template-columns:1fr} h1{font-size:36px}}
+.adv{list-style:none;padding:0;margin:14px 0}
+.adv li{padding:11px 0 11px 26px;border-bottom:1px solid var(--line);position:relative}
+.adv li:before{content:"";position:absolute;left:4px;top:21px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.adv li:last-child{border:0}
+.why{background:var(--tint);border-left:3px solid var(--sage);border-radius:0 9px 9px 0;padding:11px 16px;margin-top:12px;font-size:15.5px}
+.seg{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 22px;margin:12px 0}
+.tag{display:inline-block;background:var(--tint);color:var(--sage-ink);font-size:12.5px;letter-spacing:.4px;padding:3px 11px;border-radius:999px;margin-bottom:8px}
+.src{color:var(--muted);font-size:14px;margin-top:2px}
+.note{background:var(--warn);border-radius:12px;padding:16px 20px;margin:18px 0;font-size:15.5px}
+.note strong{color:#7A5A22}
+ol.tasks{padding-left:22px}
+ol.tasks li{margin:12px 0}
+.cta{background:var(--sage-dark);color:#fff;border-radius:16px;padding:34px;text-align:center;margin:22px 0}
+.cta h3{color:#fff;font-size:28px}
+.cta a.btn{display:inline-block;background:var(--mint);color:var(--sage-dark);padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:14px}
+.cta .url{display:block;margin-top:13px;color:#D6DED4;font-size:15px;word-break:break-all}
+.cta p{color:#DCE3DA;max-width:56ch;margin:0 auto}
+.offer{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px;margin:14px 0}
+.offer-main{border:2px solid var(--sage);background:#FAFCF8}
+.badge{display:inline-block;background:var(--sage);color:#fff;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;padding:3px 11px;border-radius:6px;margin-bottom:9px}
+blockquote{margin:14px 0;padding:14px 20px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0;font-style:italic;color:#353B36}
+footer{margin-top:56px;padding:30px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{max-width:70ch}
+footer a{color:var(--sage-dark)}
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  .wrap{max-width:100%;padding:0 14mm}
+  header{padding:16mm 0 11mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{padding:7mm 0 0}
+  h2{margin-top:2mm}
+  .adv li{padding:7px 0 7px 24px}
+  p{margin:8px 0}
+  .card,.seg,.offer,.cta,.note,.why,blockquote{page-break-inside:avoid;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  h2,h3,.sec-num{page-break-after:avoid;break-after:avoid}
+  .card,.seg,.offer{padding:16px 20px;margin:10px 0}
+  .why{margin-top:9px;padding:9px 14px}
+  .cta{padding:24px;margin:16px 0}
+  footer{margin-top:28px;padding:18px 0 20px}
+  h1{font-size:28pt}h2{font-size:20pt}h3{font-size:14pt}
+  a{color:inherit;text-decoration:none}
+  @page{size:A4;margin:0}
+}
+</style>
+</head>
+<body><header><div class="wrap"><p class="eyebrow">Анализ и предложение · Екатерина Прохневич</p><h1>Сайт для Premier Apart</h1><p>Посмотрела вашу визитку и карточки квартир в Перми. Предлагаю собрать адреса в одном каталоге и дать гостю короткий путь от выбора квартиры до проверки дат.</p><p class="sub">4 декабря 2026 · <a href="https://premierapart-perm.clients.site/">Ваш сайт</a> · <a href="https://yandex.ru/maps/org/premyer_apart/128067877111/">Яндекс Карты</a></p></div></header><main class="wrap"><section><h2>Что я увидела</h2><div class="card"><h3>Визитка уже помогает связаться</h3><p>На сайте есть телефон, мессенджеры, фото и отзывы. Новый сайт может продолжить этот путь подбором квартиры.</p></div><div class="card"><h3>Адреса можно сравнить в одном месте</h3><p>В карточке на Никулина перечислены варианты на Островского, Пушкина и Никулина. Гостю удобно показать их рядом и объяснить разницу по районам. <a href="https://yandex.ru/maps/org/premyer_apart/128067877111/">Яндекс Карты</a></p></div><div class="card"><h3>Условия зависят от дат</h3><p>На площадке бронирования гостю предлагают сначала выбрать даты. На сайте стоит вести сразу к нужной квартире. <a href="https://travel.yandex.ru/hotels/perm/premer-apart-kvartira-v-tsentre-permi-u-parka-gorkogo/">Яндекс Путешествия</a></p></div><div class="card"><h3>Отзывы помогают снять вопросы</h3><p>Гости упоминают чистоту, удобное заселение и документы для командировки. Эти детали стоит вынести рядом с выбором квартиры. <a href="https://premierapart-perm.clients.site/#reviews">Отзывы</a></p></div><div class="card"><h3>Карты уже приводят к вашим контактам</h3><p>В подтверждённой карточке на Никулина есть телефон и сайт. Можно дополнить путь из Карт до бронирования кнопкой в Telegram. <a href="https://yandex.ru/maps/org/premyer_apart/128067877111/">Яндекс Карты</a></p></div></section><section><h2>Ваши преимущества</h2><p>По вашей визитке и объявлению квартиры на Пушкина, 6. <a href="https://premierapart-perm.clients.site/">Сайт</a> · <a href="https://otello.ru/hotel/70358702215797658">Отелло</a></p><ul class="adv"><li><b>Разные адреса.</b> Есть варианты у парка Горького, ТРК «Семья» и ОДК.</li><li><b>Бесконтактный заезд.</b> Инструкции можно получить у владельца.</li><li><b>Кухня.</b> На Пушкина указаны плита, духовка и посуда.</li><li><b>Wi-Fi.</b> Указан в карточках и упоминается в отзыве о командировке.</li><li><b>Отчётные документы.</b> Для Пушкина указаны чек с QR-кодом, договор и акт.</li><li><b>Работа с юрлицами.</b> Указана в объявлении на Пушкина.</li><li><b>До четырёх гостей.</b> На Пушкина есть двуспальная кровать и раскладной диван.</li><li><b>Уборка после каждого гостя.</b> Указана в объявлении на Пушкина.</li></ul></section><section><h2>Что работает и что можно улучшить</h2><div class="grid two"><div class="card"><h3>Что работает</h3><p>Гости уже находят вас на Картах и площадках бронирования. В визитке можно посмотреть фото и связаться с вами.</p></div><div class="card"><h3>Что добавить</h3><p>Сравнение квартир, выбор по цели поездки и ссылку на проверку дат рядом с конкретным адресом.</p></div></div></section><section><h2>Как устроен выбор у конкурентов</h2><div class="card"><h3>Апарт59</h3><p>На сайте есть каталог с вместимостью и параметрами квартир. У вас такую же задачу могут решить короткие карточки с адресом и ориентиром. <a href="https://apart59.ru/">Апарт59</a></p></div><div class="card"><h3>Bravo Apart</h3><p>На сайте опубликованы правила проживания и время заезда. Для Premier Apart стоит вынести условия бесконтактного заселения и документы в быстрые ответы. <a href="https://bravo-apart.ru/">Bravo Apart</a></p></div><p class="note">Сайт можно использовать как общую ссылку из Карт и переписки. Гость сможет сравнить варианты перед переходом к бронированию.</p></section><section><h2>Кто будет выбирать квартиру</h2><ul class="adv"><li><b>Гости в командировке.</b> Как получить отчётные документы и есть ли Wi-Fi?</li><li><b>Туристы.</b> Какая квартира ближе к центру и парку Горького?</li><li><b>Семьи.</b> Сколько гостей помещается и есть ли отдельная спальня?</li><li><b>Гости рядом с ОДК.</b> Какой адрес удобнее для рабочей поездки?</li></ul><p>Это сценарии подбора, которые предлагаю проверить по вашим бронированиям.</p></section><section><h2>Что должен делать сайт</h2><ol class="tasks"><li>Приводить гостя из Карт и переписки к нужному адресу.</li><li>Показывать, где проверить цены на выбранные даты.</li><li>Помогать сравнить адреса и оснащение.</li><li>Объяснять, как проходит заселение.</li><li>Давать ссылку на конкретную квартиру для пересылки.</li><li>Собирать отзывы и ответы на частые вопросы в одном месте.</li></ol></section><section><h2>Прототип</h2><p>На первом экране — фотография спальни с большим окном и зелёным изголовьем. Дальше можно посмотреть структуру каталога, выбрать цель поездки и открыть карточку квартиры.</p><p>В карточках стоят заглушки для фотографий. Даты и цены проверяются на площадках бронирования или у владельца.</p><div class="cta"><h3>Посмотреть прототип</h3><a class="btn" href="https://eproh24-ship-it.github.io/prototipy/premier-apart-perm/">Открыть сайт</a><span class="url">https://eproh24-ship-it.github.io/prototipy/premier-apart-perm/</span></div></section><section><h2>Что могу сделать для Premier Apart</h2><div class="offer offer-main"><h3>Сайт с каталогом квартир</h3><p>Главная страница, карточки квартир, ответы на вопросы и переход к бронированию или в чат. Состав и стоимость согласуем по числу квартир и выбранному способу бронирования.</p></div><div class="offer"><h3>Дополнительно · Telegram-бот для бронирования</h3><p>Гость открывает Telegram из Яндекс Карт, нажимает «Забронировать» в закреплённом сообщении канала и указывает даты и число гостей. Бот собирает заявку, которую подтверждает администратор. Если у вас есть система бронирования с доступными датами и ценами, можно обсудить подключение и подтверждение прямо в Telegram.</p><p>Прямую ссылку на бота в карточке можно проверить при настройке Яндекс Бизнеса. <a href="https://yandex.ru/support/business-priority/ru/manage/contacts">Справка Яндекса</a></p><p><a href="https://eproh24-ship-it.github.io/prototipy/premier-apart-perm/demo.html">Попробовать сценарий бронирования ↗</a></p></div></section></main><footer><div class="wrap"><p>Екатерина Прохневич · разработка сайтов</p><p><a href="KP-Premier-Apart.pdf" class="download">Скачать КП в PDF</a></p></div></footer></body></html>
+
+
+
