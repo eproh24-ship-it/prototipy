@@ -33,14 +33,15 @@
   .hero .button{min-height:46px;padding:10px 15px}
 }
 
-.booking-section{padding:26px 0 23px;background:#e9eee5;color:#20362d}
-.booking-section h2{font-size:clamp(27px,3vw,38px);margin:0 0 15px}
-#booking-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:end;gap:12px}
-#booking-form label{display:grid;gap:4px;font-size:13px;font-weight:800}
-#booking-form input,#booking-form select{width:100%;min-width:0;min-height:48px;background:#fafbf7;color:#20362d;border:1px solid #a4b3a4;border-radius:5px;padding:8px 11px;font:700 16px/1.2 var(--body)}
-#booking-form .button{min-height:48px;border:0;background:#26483b;color:#fff;padding-block:10px}
+.hero-booking{margin-top:22px}
+.hero-booking h2{font:800 15px/1.3 var(--body);letter-spacing:0;margin:0 0 9px}
+#booking-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:10px}
+#booking-form label{display:grid;gap:4px;font-size:12px;font-weight:800}
+#booking-form input,#booking-form select{width:100%;min-width:0;min-height:44px;background:#fafbf7;color:#20362d;border:1px solid #a4b3a4;border-radius:5px;padding:7px 8px;font:700 15px/1.2 var(--body)}
+#booking-form .button{min-height:44px;border:0;background:#26483b;color:#fff;padding:8px;font-size:13px;line-height:1.2}
 #booking-form .button:hover{background:#345b4b}
-.booking-note{margin:12px 0 0;font-size:13px;color:#43594a}
+.booking-note{margin:9px 0 0;font-size:12px;color:#43594a}
 .booking-selection{padding:10px 14px;background:#e9eee5;color:#20362d;border-radius:5px}
-@media(max-width:760px){#booking-form{grid-template-columns:repeat(2,minmax(0,1fr))}#booking-form .button{white-space:normal}}
-@media(max-width:420px){#booking-form .button{grid-column:1/-1}#booking-form label:last-of-type{grid-column:1/-1}}
+@media(min-width:761px) and (max-width:1050px){.hero{grid-template-columns:minmax(300px,42fr) minmax(0,58fr)}}
+@media(max-width:760px){.hero-booking{margin-top:18px}}
+@media(max-width:430px){.header{gap:12px}.logo{font-size:21px}.top-contact{font-size:13px}.hero h1 br{display:initial}}

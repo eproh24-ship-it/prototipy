@@ -1,15 +1,10 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Premier Apart — квартиры посуточно в Перми</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Prata&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Prata&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=hero-booking"><script src="app.js?v=hero-booking" defer></script></head>
 <body class="hero-katya"><header class="header"><a class="logo" href="./index.html">Premier <em>Apart.</em></a><nav aria-label="Навигация"><a href="#apartments">Квартиры</a><a href="#service">Сервис</a><a href="#reviews">Отзывы</a></nav><a class="top-contact" href="tel:+79523331373">+7 952 333-13-73</a></header>
 <main><section class="hero" aria-labelledby="hero-title">
-<div class="hero-inner"><p class="hero-location">Пермь · квартиры посуточно</p><h1 id="hero-title">В Перми,<br> как дома</h1><p>Квартиры с кухней и бесконтактным заселением. Для отдыха и командировок.</p><a class="button amber" href="#booking">Выбрать даты <span aria-hidden="true">↘</span></a></div>
-<figure class="hero-frame"><img class="hero-photo" src="bedroom-katya.png" alt="Спальня с зелёным изголовьем, оранжевыми подушками и большим окном" fetchpriority="high"></figure>
-</section>
-<section id="booking" class="booking-section" aria-labelledby="booking-title">
-  <div class="wrap">
-    <h2 id="booking-title">Выберите даты</h2>
-    <form id="booking-form">
+<div class="hero-inner"><p class="hero-location">Пермь · квартиры посуточно</p><h1 id="hero-title">В Перми,<br> как дома</h1><p>Квартиры с кухней и бесконтактным заселением. Для отдыха и командировок.</p><div id="booking" class="hero-booking" aria-labelledby="booking-title"><h2 id="booking-title">Выберите даты</h2>
+<form id="booking-form">
       <label for="arrival">Заезд
         <input id="arrival" name="arrival" type="date" required>
       </label>
@@ -26,9 +21,10 @@
       </label>
       <button class="button" type="submit">Посмотреть квартиры</button>
     </form>
-    <p class="booking-note">Наличие и стоимость можно уточнить в карточке квартиры.</p>
-  </div>
+<p class="booking-note">Наличие и стоимость можно уточнить в карточке квартиры.</p></div></div>
+<figure class="hero-frame"><img class="hero-photo" src="bedroom-katya.png" alt="Спальня с зелёным изголовьем, оранжевыми подушками и большим окном" fetchpriority="high"></figure>
 </section>
+
 <div class="benefits"><span>Бесконтактное заселение</span><span>Кухня и Wi-Fi</span><span>Документы для командировок</span></div>
 <section id="apartments" class="wrap section" tabindex="-1"><div class="section-intro"><div><p class="eyebrow dark">Выбор квартиры</p><h2>Где остановимся?</h2></div><p>Выберите цель поездки или откройте все варианты.</p></div>
 <p class="booking-selection" id="booking-selection" role="status" hidden></p><div class="tools"><div class="filters" aria-label="Цель поездки"><button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="center" aria-pressed="false">В центре</button><button type="button" data-filter="work" aria-pressed="false">В командировку</button></div><input type="search" id="search" aria-label="Поиск по адресу" placeholder="Поиск по адресу"></div>
