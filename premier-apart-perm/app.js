@@ -21,6 +21,46 @@ const search = document.querySelector("#search");
 const dialog = document.querySelector("#room");
 let activeFilter = "all";
 
+const bookingForm = document.querySelector("#booking-form");
+const arrival = bookingForm.elements.arrival;
+const departure = bookingForm.elements.departure;
+const guests = bookingForm.elements.guests;
+const selection = document.querySelector("#booking-selection");
+const roomTrip = document.querySelector("#room-trip");
+const dateFormat = new Intl.DateTimeFormat("ru-RU", {
+  day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
+});
+const today = new Intl.DateTimeFormat("sv-SE", {
+  year: "numeric", month: "2-digit", day: "2-digit", timeZone: "Asia/Yekaterinburg"
+}).format(new Date());
+
+function nextDay(value) {
+  const date = new Date(value + "T00:00:00Z");
+  date.setUTCDate(date.getUTCDate() + 1);
+  return date.toISOString().slice(0, 10);
+}
+
+function syncDates() {
+  departure.min = nextDay(arrival.validity.valid && arrival.value ? arrival.value : today);
+}
+
+arrival.min = today;
+syncDates();
+bookingForm.addEventListener("change", event => {
+  syncDates();
+  if (event.target === arrival && departure.value < departure.min) departure.value = "";
+});
+bookingForm.addEventListener("submit", event => {
+  event.preventDefault();
+  const dates = [arrival.value, departure.value].map(date => dateFormat.format(new Date(date)));
+  const guestLabel = guests.selectedOptions[0].textContent;
+  selection.textContent = "Ваши даты: " + dates.join(" — ") + " · " + guestLabel;
+  selection.hidden = false;
+  const catalog = document.querySelector("#apartments");
+  catalog.focus({ preventScroll: true });
+  catalog.scrollIntoView();
+});
+
 function updateRooms() {
   const query = search.value.toLocaleLowerCase("ru").trim().replace(/[,\.]/g, "");
   let visible = 0;
@@ -51,6 +91,8 @@ for (const trigger of document.querySelectorAll("[data-room]")) {
     const booking = document.querySelector("#room-book");
     booking.href = apartment.url;
     booking.textContent = apartment.action || "Проверить даты и цены ↗";
+    roomTrip.textContent = selection.textContent;
+    roomTrip.hidden = selection.hidden;
     dialog.showModal();
   });
 }
