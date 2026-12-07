@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Фазенда A-frame — дом у Урванского озера</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2eee6;color:#252c21;font:16px/1.5 Arial,sans-serif}
+button,a{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid #cb7941;outline-offset:4px}
+.review{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(16px,4vw,56px);background:#fffdf8;font-size:13px}
+.review nav{display:flex;flex-wrap:wrap;gap:6px}
+.review button{border:0;background:#eee9df;color:#252c21;padding:7px 12px;border-radius:5px}
+.review button[aria-pressed=true]{background:#293e2d;color:white}
+.scene{min-height:min(760px,calc(100svh - 96px));position:relative;isolation:isolate}
+.scene[hidden]{display:none}
+.head{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 6%;position:relative;z-index:2}
+.brand{font-weight:700;letter-spacing:3px;font-size:14px}
+.contact{font-size:14px;text-underline-offset:5px}
+.copy{position:relative;z-index:1}
+.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:700;margin:0 0 18px}
+h1{font:400 clamp(48px,6.7vw,112px)/.95 Georgia,serif;letter-spacing:-.055em;margin:0;text-wrap:balance}
+.intro{max-width:390px;font-size:18px;margin:22px 0 28px}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;text-decoration:none;border-radius:3px;font-weight:700}
+.photo{display:block;width:100%;height:100%;object-fit:cover}
+.cinema{color:#fff7e9;background:#243821;display:flex;flex-direction:column}
+.cinema .back{position:absolute;inset:0;z-index:-2;object-position:center 55%}
+.cinema:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#111b11eb 0%,#111b11a8 31%,#111b1118 76%),linear-gradient(#15201570,transparent 24%,transparent 68%,#15201565)}
+.cinema .copy{margin:auto 6%;padding:42px 0 76px;max-width:650px}
+.cinema .cta{background:#f5e4ba;color:#262c21}
+.distance{margin:22px 0 0;font-size:13px}
+.editorial{background:#e9e0cb;display:grid;grid-template-rows:auto 1fr}
+.editorial .head{padding-inline:6%}
+.spread{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;padding:0 6% 5%;gap:5%}
+.spread .copy{align-self:center;padding:26px 0}
+.editorial h1{font-size:clamp(48px,6.9vw,104px)}
+.editorial h1 em{color:#78442d;font-weight:400}
+.editorial .cta{background:#314732;color:#fff}
+.album{display:grid;grid-template-columns:1.7fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-height:500px}
+.album img{min-width:0;min-height:0}
+.album img:first-child{grid-row:span 2}
+.practical{background:#f6f3e9;display:grid;grid-template-rows:auto 1fr}
+.practical .head{border-bottom:1px solid #ddd9cd}
+.practical h1{font:700 clamp(42px,5.3vw,82px)/.98 Arial,sans-serif;letter-spacing:-.075em}
+.practical .spread{align-items:center;padding-top:4%;gap:5%;grid-template-columns:1fr 1.03fr}
+.practical .photo{height:clamp(360px,49vw,555px);border-radius:8px}
+.practical .cta{background:#314732;color:white;border:0}
+.fields{border-top:1px solid #d5cebd;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.fields label{display:grid;gap:3px;font-size:12px;font-weight:700}
+.fields input{min-height:43px;padding:6px 9px;color:#252c21;background:white;border:1px solid #b6b3a5;border-radius:3px;font:14px Arial,sans-serif}
+.fields button{align-self:end;min-height:43px}
+#date-note{font-size:13px;margin:10px 0 0}
+footer{padding:10px 6%;font-size:12px;color:#565b50;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:720px){
+ .review{align-items:flex-start;flex-direction:column;gap:6px;padding:8px 16px}
+ .review button{padding:6px 9px}
+ .head{padding-block:17px}.contact{font-size:13px}
+ .cinema{min-height:650px}.cinema .copy{margin-top:auto;margin-bottom:0;padding-bottom:36px}
+ .cinema .back{object-position:59% center}
+ .cinema:after{background:linear-gradient(#16221686,transparent 24%,#142014b0 52%,#142014f0)}
+ .intro{font-size:16px;margin:15px 0 19px}
+ .spread,.practical .spread{grid-template-columns:1fr;gap:12px;padding-bottom:22px}
+ .spread .copy{padding:12px 0 5px}
+ .editorial .album{min-height:0;height:230px;grid-row:1}
+ .practical .photo{height:230px;grid-row:1}
+ .practical h1{font-size:clamp(39px,10vw,56px)}
+ .kicker{font-size:10px;margin-bottom:11px}
+}
+.details{background:#f6f3e9}
+.details[hidden]{display:none}
+.detail{padding:clamp(48px,7vw,100px) 6%;border-bottom:1px solid #ded7c7}
+.detail h2{margin:0 0 18px;font:400 clamp(36px,5vw,68px)/1 Georgia,serif;letter-spacing:-.04em}
+.detail p{max-width:580px}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%}
+.detail-grid .photo{height:clamp(230px,35vw,470px);border-radius:4px}
+.detail figure{margin:0}
+.detail figcaption{margin-top:8px;font-size:14px}
+.detail .cta{background:#314732;color:white;margin-top:10px}
+.rules details{max-width:720px;border-bottom:1px solid #d5cebd;padding:14px 0}
+.rules summary{cursor:pointer;font-weight:bold}
+.arrival{background:#e9e0cb}
+@media(max-width:720px){.detail-grid{grid-template-columns:1fr;gap:22px}}
+.site-nav{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}.site-nav a{text-underline-offset:5px}@media(max-width:520px){.site-nav{gap:8px 12px;justify-content:flex-end}.site-nav a:nth-child(2){display:none}}</style>
+</head>
+<body>
+
+<main>
+ <section id="lake" class="scene cinema" aria-labelledby="lake-title">
+  <img class="photo back" src="assets/68716c40adec8.jpg" alt="Дом «Фазенды» за гамаком и зеленью">
+  <header class="head"><span class="brand">ФАЗЕНДА A-FRAME</span><nav class="site-nav" aria-label="Разделы сайта"><a href="#house">О доме</a><a href="#outdoors">На участке</a><a href="#route">Как доехать</a></nav></header>
+  <div class="copy">
+   <p class="kicker">Верхозерье · Владимирская область</p>
+   <h1 id="lake-title">У озера<br>время тише</h1>
+   <p class="intro">Дом на берегу Урванского озера. Утром — кофе на террасе, вечером — горячая купель под открытым небом.</p>
+   <a class="cta" href="https://murom.sutochno.ru/1775108">Посмотреть свободные даты&nbsp; ↗</a>
+   <p class="distance">20 км от Мурома · до 6 гостей</p>
+  </div>
+ </section>
+ <div id="lake-details" class="details">
+  <section class="detail detail-grid" id="house">
+   <div>
+    <h2>Целый дом для своих</h2>
+    <p>До 6 гостей. Две спальни с двуспальными кроватями и раскладной диван в гостиной.</p>
+    <p>В доме есть кухня с посудой, душ, Wi-Fi и проектор для вечернего кино. На террасе — стол и подвесное кресло.</p>
+   </div>
+   <figure>
+    <img class="photo" src="assets/68716cb6d5818.jpg" loading="lazy" alt="Светлая кухня в доме «Фазенды»">
+    <figcaption>Кухня в доме</figcaption>
+   </figure>
+  </section>
+  <section class="detail detail-grid" id="outdoors">
+   <figure>
+    <img class="photo" src="assets/68716c83bb023.jpg" loading="lazy" alt="Деревянные кресла у костровой чаши">
+    <figcaption>Костровая зона на участке</figcaption>
+   </figure>
+   <div>
+    <h2>Вечер под открытым небом</h2>
+    <p>Прогуляйтесь к Урванскому озеру, приготовьте ужин на мангале и посидите у огня. Горячую купель на участке можно заказать за доплату.</p>
+   </div>
+  </section>
+  <section class="detail rules">
+   <h2>Перед поездкой</h2>
+   <details><summary>Когда заезд и выезд?</summary><p>Заезд с 15:00, выезд до 12:00.</p></details>
+   <details><summary>Можно ли устроить вечеринку?</summary><p>Дом сдаётся для спокойного отдыха. Вечеринки и мероприятия запрещены.</p></details>
+   <details><summary>Где посмотреть цену и отзывы?</summary><p>Стоимость на выбранные даты, условия бронирования и отзывы гостей доступны <a href="https://murom.sutochno.ru/1775108">в объявлении владельца</a>.</p></details>
+  </section>
+  <section class="detail arrival" id="route">
+   <h2>До встречи в Верхозерье</h2>
+   <p>Владимирская область, село Верхозерье, Озёрная улица, 65/1. В 20 км от Мурома.</p>
+   <a class="cta" href="https://murom.sutochno.ru/1775108">Посмотреть свободные даты ↗</a>
+   <p><a href="https://yandex.ru/maps/?text=%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B7%D0%B5%D1%80%D1%8C%D0%B5%2C%20%D0%9E%D0%B7%D1%91%D1%80%D0%BD%D0%B0%D1%8F%2065%2F1">Открыть адрес на карте ↗</a></p>
+  </section>
+ </div>
+</main>
+<footer><span>Прототип сайта · Екатерина Прохневич</span><a href="https://murom.sutochno.ru/1775108">Фото из объявления «Фазенды»</a></footer>
+
+</body>
+</html>
+
