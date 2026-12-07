@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>КрасРоял — анализ и предложение</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Роли цветов постоянные, значения — под клиента: акцент из логотипа или обложки группы */
+:root{
+  --sage:#5F7A5C; --sage-dark:#26302A; --sage-ink:#46604A; --gold:#A8762A; --mint:#CFE3CB;
+  --bg:#FBF9F6; --paper:#fff; --ink:#23241F; --muted:#666A63; --line:#E3DFD3; --tint:#EFF3EC; --warn:#FBF3E2;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:46px;margin-bottom:16px}
+h2{font-size:32px;margin:0 0 6px}
+h3{font-size:22px;margin:0 0 6px}
+p{margin:11px 0}
+.sub{color:var(--muted);font-size:14.5px}
+p.sub{max-width:72ch}
+header{background:var(--sage-dark);color:#fff;padding:56px 0 48px}
+header .eyebrow{letter-spacing:3.4px;text-transform:uppercase;font-size:12px;color:var(--mint);margin-bottom:18px}
+header h1{color:#fff;max-width:24ch}
+header p{color:#E4E9E1;max-width:64ch}
+header .sub{color:#AEB9AE;margin-top:20px}
+header a{color:#E4E9E1}
+section{padding:46px 0 6px}
+.sec-num{display:block;width:max-content;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;color:var(--sage);border-bottom:2px solid var(--sage);padding-bottom:5px;margin-bottom:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px;margin:14px 0}
+.card .n{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;color:var(--sage);line-height:1;margin-bottom:6px}
+.grid.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.grid.two{grid-template-columns:1fr} h1{font-size:36px}}
+.adv{list-style:none;padding:0;margin:14px 0}
+.adv li{padding:11px 0 11px 26px;border-bottom:1px solid var(--line);position:relative}
+.adv li:before{content:"";position:absolute;left:4px;top:21px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.adv li:last-child{border:0}
+.why{background:var(--tint);border-left:3px solid var(--sage);border-radius:0 9px 9px 0;padding:11px 16px;margin-top:12px;font-size:15.5px}
+.seg{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 22px;margin:12px 0}
+.tag{display:inline-block;background:var(--tint);color:var(--sage-ink);font-size:12.5px;letter-spacing:.4px;padding:3px 11px;border-radius:999px;margin-bottom:8px}
+.src{color:var(--muted);font-size:14px;margin-top:2px}
+.note{background:var(--warn);border-radius:12px;padding:16px 20px;margin:18px 0;font-size:15.5px}
+.note strong{color:#7A5A22}
+ol.tasks{padding-left:22px}
+ol.tasks li{margin:12px 0}
+.cta{background:var(--sage-dark);color:#fff;border-radius:16px;padding:34px;text-align:center;margin:22px 0}
+.cta h3{color:#fff;font-size:28px}
+.cta a.btn{display:inline-block;background:var(--mint);color:var(--sage-dark);padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:14px}
+.cta .url{display:block;margin-top:13px;color:#D6DED4;font-size:15px;word-break:break-all}
+.cta p{color:#DCE3DA;max-width:56ch;margin:0 auto}
+.offer{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px;margin:14px 0}
+.offer-main{border:2px solid var(--sage);background:#FAFCF8}
+.badge{display:inline-block;background:var(--sage);color:#fff;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;padding:3px 11px;border-radius:6px;margin-bottom:9px}
+blockquote{margin:14px 0;padding:14px 20px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0;font-style:italic;color:#353B36}
+footer{margin-top:56px;padding:30px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{max-width:70ch}
+footer a{color:var(--sage-dark)}
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  .wrap{max-width:100%;padding:0 14mm}
+  header{padding:16mm 0 11mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{padding:7mm 0 0}
+  h2{margin-top:2mm}
+  .adv li{padding:7px 0 7px 24px}
+  p{margin:8px 0}
+  .card,.seg,.offer,.cta,.note,.why,blockquote{page-break-inside:avoid;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  h2,h3,.sec-num{page-break-after:avoid;break-after:avoid}
+  .card,.seg,.offer{padding:16px 20px;margin:10px 0}
+  .why{margin-top:9px;padding:9px 14px}
+  .cta{padding:24px;margin:16px 0}
+  footer{margin-top:28px;padding:18px 0 20px}
+  h1{font-size:28pt}h2{font-size:20pt}h3{font-size:14pt}
+  a{color:inherit;text-decoration:none}
+  @page{margin:0}
+}
+</style>
+</head>
+<body><header><div class="wrap"><div class="eyebrow">Анализ и&nbsp;предложение · Екатерина Прохневич</div><h1>КрасРоял · сайт для&nbsp;апартаментов</h1><p>Посмотрела, как&nbsp;гости выбирают квартиры «КрасРоял» в&nbsp;Красноярске, и&nbsp;собрала прототип. Туристы смогут подобрать квартиру ближе к&nbsp;центру, а&nbsp;участники выставок&nbsp;— рядом с&nbsp;МВДЦ «Сибирь». Стоимость и&nbsp;наличие на&nbsp;нужные даты гость проверит в&nbsp;карточке выбранной квартиры.</p><p class="sub">Красноярск · 7 декабря 2026 года</p></div></header><main class="wrap"><section><h2>Что&nbsp;показал разбор</h2><div class="grid two"><div class="card"><h3>У&nbsp;«КрасРоял» есть несколько адресов</h3><p>В&nbsp;открытых карточках подтверждаются Бограда, 108, Мира, 152/2 и&nbsp;Октябрьская, 16.</p></div><div class="card"><h3>Бронирование уже&nbsp;работает через&nbsp;площадки</h3><p>В&nbsp;Яндекс Путешествиях и&nbsp;Отелло гость может открыть карточку объекта и&nbsp;проверить даты и&nbsp;цену.</p></div><div class="card"><h3>Локация помогает выбрать квартиру</h3><p>Бограда и&nbsp;Мира подходят для&nbsp;поездки в&nbsp;исторический центр. Октябрьская, 16&nbsp;— вариант рядом с&nbsp;МВДЦ «Сибирь».</p></div><div class="card"><h3>Условия важно привязывать к&nbsp;адресу</h3><p>Отелло указывает время заселения и&nbsp;залог в&nbsp;карточках конкретных квартир. Эти&nbsp;сведения стоит показывать рядом с&nbsp;объектом.</p></div><div class="card"><h3>Отзывы полезнее рядом с&nbsp;квартирой</h3><p>На&nbsp;Мира гости отмечают тишину, чистоту и&nbsp;расположение. На&nbsp;странице Бограда в&nbsp;доступной версии Яндекса отзывов не&nbsp;было.</p></div></div></section><section><h2>Что&nbsp;уже&nbsp;работает</h2><div class="grid two"><div class="card"><h3>Понятное описание оснащения</h3><p>В&nbsp;карточках указаны кухня, стиральная машина и&nbsp;Wi-Fi. На&nbsp;Бограда отдельно показаны кровать и&nbsp;диван-кровать.</p></div><div class="card"><h3>Варианты для&nbsp;разных поездок</h3><p>На&nbsp;Мира, 152/2 в&nbsp;Отелло заявлено до&nbsp;четырёх гостей, на&nbsp;Октябрьской, 16&nbsp;— до&nbsp;двух.</p></div><div class="card"><h3>Фотографии уже&nbsp;есть на&nbsp;площадках</h3><p>Их&nbsp;можно заменить в&nbsp;прототипе оригиналами, которые команда подтвердит для&nbsp;сайта.</p></div></div></section><section><h2>Что&nbsp;можно улучшить</h2><div class="grid two"><div class="card"><h3>Собрать адреса в&nbsp;один каталог</h3><p>Дать гостю выбрать расположение и&nbsp;сравнить вместимость, спальные места и&nbsp;оснащение.</p></div><div class="card"><h3>Согласовать данные по&nbsp;каждому адресу</h3><p>Например, площадь на&nbsp;Мира указана как&nbsp;32 м² в&nbsp;Яндексе и&nbsp;33 м² в&nbsp;ЦИАН. Для&nbsp;сайта нужна единая цифра.</p></div><div class="card"><h3>Показывать реальную цену на&nbsp;даты</h3><p>Вести к&nbsp;действующему тарифу. Для&nbsp;прямой брони на&nbsp;сайте потребуется актуальный календарь.</p></div><div class="card"><h3>Отвечать на&nbsp;вопросы до&nbsp;оплаты</h3><p>По&nbsp;каждой квартире указать время заселения, сумму и&nbsp;условия возврата залога, ограничения и&nbsp;способ связи.</p></div></div></section><section><h2>Как&nbsp;устроены сайты конкурентов</h2><div class="grid two"><div class="card"><h3>KRASROOM</h3><p>Группирует квартиры по&nbsp;расположению и&nbsp;особенностям, показывает отзывы и&nbsp;отдельно обращается к&nbsp;командировочным. <a href="https://krasroom.ru/">Сайт KRASROOM</a>.</p></div><div class="card"><h3>Apartel на&nbsp;Мира</h3><p>Показывает варианты в&nbsp;одном районе и&nbsp;рассказывает, какое оснащение есть в&nbsp;квартирах. <a href="https://apartelmira.ru/">Сайт Apartel</a>.</p></div><div class="card"><h3>Что&nbsp;применить</h3><p>Сделать удобный выбор по&nbsp;локации уже&nbsp;на&nbsp;первом экране каталога. У&nbsp;каждой квартиры рядом показать условия и&nbsp;кнопку к&nbsp;брони.</p></div></div></section><section><h2>Кто будет пользоваться сайтом</h2><div class="grid two"><div class="card"><h3>Гости на&nbsp;выходные</h3><p>Где&nbsp;остановиться ближе к&nbsp;центру?</p></div><div class="card"><h3>Посетители выставок и&nbsp;мероприятий</h3><p>Как&nbsp;выбрать жильё рядом с&nbsp;МВДЦ «Сибирь»?</p></div><div class="card"><h3>Семьи и&nbsp;небольшие компании</h3><p>Сколько гостей помещается и&nbsp;сколько спальных мест?</p></div><div class="card"><h3>Командировочные</h3><p>Какие условия заезда и&nbsp;можно&nbsp;ли оформить документы? Наличие документов нужно уточнить у&nbsp;команды.</p></div></div></section><section><h2>Прототип и&nbsp;следующий этап</h2><div class="grid two"><div class="card"><h3>Первый запуск</h3><p>Каталог из&nbsp;согласованных квартир с&nbsp;фильтром по&nbsp;расположению и&nbsp;переходом к&nbsp;существующим карточкам бронирования. В&nbsp;прототипе три подтверждённых адреса и&nbsp;места для&nbsp;фотографий.</p></div><div class="card"><h3>После&nbsp;проверки спроса</h3><p>Можно добавить календарь и&nbsp;прямую бронь, если&nbsp;будет единый источник цен и&nbsp;доступности.</p></div></div></section><div class="cta"><h3>Посмотреть прототип сайта</h3><a class="btn" href="https://eproh24-ship-it.github.io/prototipy/krasroyal/">Открыть прототип</a><span class="url">https://eproh24-ship-it.github.io/prototipy/krasroyal/</span></div><footer><p>Карточки для&nbsp;разбора&nbsp;— <a href="https://travel.yandex.ru/hotels/krasnoyarsk/krasroyal-apartamenty-na-bograda-108/">Яндекс Путешествия, Бограда, 108</a>, <a href="https://travel.yandex.ru/hotels/krasnoyarsk/krasroyal-apartamenty-na-prospekt-mira-152-2/">Яндекс Путешествия, Мира, 152/2</a>, <a href="https://otello.ru/hotel/70358702215811470">Отелло, Мира, 152/2</a>, <a href="https://otello.ru/hotel/70358702215856377">Отелло, Октябрьская, 16</a>, <a href="https://krasnoyarsk.cian.ru/rent/flat/336230279/">ЦИАН, Мира, 152/2</a>.</p><p>Екатерина Прохневич · разработка сайтов для&nbsp;малого бизнеса · <a href="KP-KrasRoyal.pdf">Версия в&nbsp;PDF</a></p></footer></main></body></html>
