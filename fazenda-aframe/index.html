@@ -85,17 +85,31 @@ footer{padding:10px 6%;font-size:12px;color:#565b50;display:flex;justify-content
 .arrival{background:#e9e0cb}
 @media(max-width:720px){.detail-grid{grid-template-columns:1fr;gap:22px}}
 .site-nav{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}.site-nav a{text-underline-offset:5px}@media(max-width:520px){.site-nav{gap:8px 12px;justify-content:flex-end}.site-nav a:nth-child(2){display:none}}
-.hero-layout{width:88%;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,375px);align-items:center;gap:clamp(24px,6vw,100px);padding:30px 0 70px}
-.cinema .hero-layout .copy{margin:0;padding:0}
-.booking{position:relative;z-index:2;background:#f6efe0;color:#293829;padding:24px;border:1px solid #d9ccb0;border-radius:8px;box-shadow:0 16px 50px #15201544;scroll-margin-top:16px;color-scheme:light}
-.booking h2{font:400 clamp(27px,3vw,35px)/1.08 Georgia,serif;margin:0 0 20px;letter-spacing:-.035em}
- .booking form[hidden]{display:none}.booking form{display:grid;gap:12px}.booking-dates{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}
-.booking label{display:grid;gap:5px;font-size:13px;font-weight:bold}
-.booking input,.booking select{min-width:0;width:100%;height:45px;padding:5px 8px;background:#fffdf8;border:1px solid #b9b19e;border-radius:4px;color:#293829;font:inherit}
-.cinema .booking .cta{width:100%;border:0;background:#304932;color:white;margin-top:4px}
-.booking-note{color:#5e6458;font-size:12px;margin:12px 0 0}
-#booking-summary p{margin:0 0 12px}
-@media(max-width:760px){.hero-layout{grid-template-columns:1fr;padding:72px 0 24px;gap:20px}.booking{padding:17px}.cinema .distance{margin-top:10px}.booking h2{margin-bottom:14px}}
+.hero-layout{width:88%;margin:0 auto;flex:1;display:grid;grid-template-rows:1fr auto;align-items:end;gap:24px;padding:18px 0 24px}
+.cinema .hero-layout .copy{margin:0;padding:0;align-self:center}
+.cinema .hero-layout .intro{margin-bottom:0}
+.booking{position:relative;z-index:2;width:min(100%,790px);background:#f6efe0;color:#293829;padding:12px 16px 10px;border:1px solid #d9ccb0;border-radius:7px;box-shadow:0 12px 36px #15201544;scroll-margin-top:16px;color-scheme:light}
+.booking h2{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.booking form[hidden],#booking-summary[hidden]{display:none}
+.booking form{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;align-items:end;gap:10px}
+.booking-dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.booking label{display:grid;gap:3px;font-size:12px;font-weight:bold}
+.booking input,.booking select{min-width:0;width:100%;height:41px;padding:5px 8px;background:#fffdf8;border:1px solid #b9b19e;border-radius:4px;color:#293829;font:inherit;font-size:14px}
+.cinema .booking .cta{min-height:41px;border:0;background:#304932;color:white;padding:8px 14px}
+.booking-note{color:#5e6458;font-size:11px;margin:5px 0 0}
+#booking-summary{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px}
+#booking-summary p{margin:0;font-size:13px}
+@media(max-width:760px){
+ .cinema .back,.cinema:after{height:480px;bottom:auto}
+ .cinema .back{object-position:55% center}
+ .hero-layout{padding:0 0 24px;gap:0;grid-template-rows:auto auto}
+ .cinema .hero-layout .copy{min-height:420px;display:flex;flex-direction:column;justify-content:end;padding:0 0 20px}
+ .cinema .distance{margin-top:10px}
+ .booking{width:100%;padding:12px}
+ .booking form{grid-template-columns:1fr 1fr}
+ .booking-dates{grid-column:1/-1}
+ .cinema .booking .cta{width:100%}
+}
 </style>
 </head>
 <body>
@@ -124,7 +138,7 @@ footer{padding:10px 6%;font-size:12px;color:#565b50;display:flex;justify-content
       <option value="3">3 гостя</option><option value="4">4 гостя</option>
       <option value="5">5 гостей</option><option value="6">6 гостей</option>
      </select></label>
-     <button class="cta" type="submit">Продолжить</button>
+     <button class="cta" type="submit">Забронировать</button>
     </form>
     <div id="booking-summary" hidden>
      <p id="booking-dates-text"></p>
